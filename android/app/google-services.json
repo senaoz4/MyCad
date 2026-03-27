@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "948048342040",
+    "project_id": "mycad-health-app",
+    "storage_bucket": "mycad-health-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:948048342040:android:be98fc32ba0b5b46d0276d",
+        "android_client_info": {
+          "package_name": "com.mycad.healthapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "948048342040-rtp8t7fsj8u669na0tks5cf4i7gijek6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycad.healthapp",
+            "certificate_hash": "93ba4fae29d7787868579bf76652d24e17721d79"
+          }
+        },
+        {
+          "client_id": "948048342040-eu3ci67nfejdi4nncc5qi021j4hdd29f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDd2U2HaE_vbJQytqXsFohEayNlA8NiHXM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "948048342040-eu3ci67nfejdi4nncc5qi021j4hdd29f.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
