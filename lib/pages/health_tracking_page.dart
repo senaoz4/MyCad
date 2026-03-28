@@ -192,13 +192,6 @@ class _SaglikTakibiPageState extends State<SaglikTakibiPage> {
                     '🧪',
                     () {},
                   ),
-                  _card(
-                    'Uyku Rutini',
-                    'Son güncelleme\n[Tarih]',
-                    const Color(0xFFD3D3D3),
-                    '😴',
-                    () {},
-                  ),
                 ],
               ),
             ],
